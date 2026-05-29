@@ -14,7 +14,7 @@ public class StudentManager {
             stmt.executeUpdate();
             System.out.println("Student Added Successfully");
         } catch (SQLException e) {
-            System.out.println("❌ এরর: " + e.getMessage());
+            System.out.println("Error: " + e.getMessage());
         }
     }
 
